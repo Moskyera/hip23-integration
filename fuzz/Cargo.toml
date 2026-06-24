@@ -1,0 +1,20 @@
+[package]
+name = "hip23-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2024"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+field = { git = "https://github.com/hacash/fullnodedev" }
+protocol = { git = "https://github.com/hacash/fullnodedev" }
+
+[[bin]]
+name = "tex_cell_act_parse"
+path = "fuzz_targets/tex_cell_act_parse.rs"
+test = false
+doc = false
+bench = false

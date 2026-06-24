@@ -1,0 +1,14 @@
+name: HIP-23 Integration Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  hip23:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Run HIP-23 integration suite
+        run: cargo test hip23_ -- --nocapture

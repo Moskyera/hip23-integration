@@ -1,0 +1,22 @@
+[package]
+name = "hip23-integration"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "HIP-23 integration tests for Istanbul DeFi application patterns (external to fullnodedev)"
+
+[dependencies]
+basis = { git = "https://github.com/hacash/fullnodedev" }
+field = { git = "https://github.com/hacash/fullnodedev" }
+mint = { git = "https://github.com/hacash/fullnodedev" }
+protocol = { git = "https://github.com/hacash/fullnodedev" }
+sys = { git = "https://github.com/hacash/fullnodedev" }
+testkit = { git = "https://github.com/hacash/fullnodedev" }
+x16rs = { git = "https://github.com/hacash/fullnodedev" }
+serde_json = "1.0"
+
+[dev-dependencies]
+proptest = "1.4"
+
+[workspace]
+members = [".", "fuzz"]
