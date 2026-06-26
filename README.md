@@ -2,7 +2,7 @@
 
 Integration and property tests for [HIP-23: Istanbul DeFi Application Patterns](https://github.com/hacash/doc/tree/main/HIP/protocol/hip-23).
 
-Per Hacash maintainer guidance, comprehensive functional tests live here — not in `hacash/fullnodedev`.
+Per Hacash maintainer guidance, comprehensive functional tests live here  not in `hacash/fullnodedev`.
 
 ## Specification
 
